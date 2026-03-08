@@ -1,0 +1,3 @@
+Extract 3 to 5 search keywords from the following text. Return ONLY the keywords separated by commas, nothing else.
+
+Text: {text}

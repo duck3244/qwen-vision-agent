@@ -1,0 +1,8 @@
+Based on the following search results, provide a comprehensive summary about the topic.
+
+Original query: {query}
+
+Search results:
+{results}
+
+Provide a clear, informative summary in Korean. Include key facts and relevant details.
