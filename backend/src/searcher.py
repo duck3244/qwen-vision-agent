@@ -1,6 +1,6 @@
 import time
 
-from duckduckgo_search import DDGS
+from ddgs import DDGS
 
 import config
 from src.utils import logger

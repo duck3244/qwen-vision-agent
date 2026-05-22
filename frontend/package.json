@@ -1,0 +1,28 @@
+{
+  "name": "qwen-vision-agent-frontend",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "engines": {
+    "node": "^18.18.0 || ^20.9.0 || >=22.0.0"
+  },
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc && vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "~4.1.18",
+    "@types/react": "^19.1.0",
+    "@types/react-dom": "^19.1.0",
+    "@vitejs/plugin-react": "^4.3.4",
+    "tailwindcss": "~4.1.18",
+    "typescript": "^5.7.0",
+    "vite": "^6.3.0"
+  },
+  "comment": "Tailwind은 ~4.1.x로 고정 — 4.2.0부터 @tailwindcss/oxide가 Node 20을 요구함. Vite도 ^6 고정(Vite 7은 Node 18 미지원)."
+}

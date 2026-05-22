@@ -1,0 +1,15 @@
+transformers @ git+https://github.com/huggingface/transformers.git@main
+torch>=2.7  # transformers main imports torch.distributed.checkpoint.hf_storage (2.7+)
+torchvision>=0.22
+accelerate
+pillow
+qwen-vl-utils
+ddgs
+gradio  # legacy app.py UI — web MVP uses FastAPI instead
+pytest
+
+# Web API (FastAPI MVP)
+fastapi
+uvicorn[standard]
+python-multipart  # multipart/form-data 파일 업로드
+sse-starlette     # SSE 단계별 진행 스트리밍

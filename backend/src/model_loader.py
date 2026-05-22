@@ -19,17 +19,13 @@ def load_model():
     logger.info("Loading model: %s", config.MODEL_ID)
     log_gpu_usage("before_load")
 
-    config.MODEL_CACHE_DIR.mkdir(parents=True, exist_ok=True)
-
     _processor = AutoProcessor.from_pretrained(
         config.MODEL_ID,
-        cache_dir=str(config.MODEL_CACHE_DIR),
         trust_remote_code=True,
     )
 
     _model = Qwen3_5ForConditionalGeneration.from_pretrained(
         config.MODEL_ID,
-        cache_dir=str(config.MODEL_CACHE_DIR),
         dtype=getattr(torch, config.TORCH_DTYPE),
         device_map=config.DEVICE_MAP,
         trust_remote_code=True,
